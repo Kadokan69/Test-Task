@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+    </style>
+    <link href="assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <div class="wrapper">
+        <section class="page-title">
+          <p class="page-title__subtitle">Enjoy your studying!</p>
+          <h1 class="page-title__heading">Our online courses</h1>
+        </section>
+        <section class="courses">
+          <div class="courses__toolkit">
+            <div class="courses__filter">
+              <ul class="filter__list"></ul>
+            </div>
+            <div class="courses__search">
+              <input class="search__input" placeholder="Search course..." type="text" value="" />
+            </div>
+          </div>
+          <div class="courses__grid"></div>
+          <button class="load-btn">Load more</button>
+        </section>
+      </div>
+    </main>
+    <template id="template-card">
+      <article class="card">
+        <div class="card__image"></div>
+        <div class="card__content">
+          <div class="card__badge"></div>
+          <div class="card__title"></div>
+          <div class="card__info">
+            <span class="card__price"></span>
+            <span class="card__speaker"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+    <template id="template-tabs">
+      <li class="filter__item">
+        <p class="filter__name"></p>
+        <span class="filter__count"></span>
+      </li>
+    </template>
+  </body>
+  <script type="module" src="assets/js/main.js"></script>
+</html>

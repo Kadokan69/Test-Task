@@ -1,0 +1,248 @@
+/* Сброс стилей */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+body {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+main {
+  background-image: url(../img/background.png);
+  background-repeat: no-repeat;
+  background-position-y: top;
+}
+.wrapper {
+  max-width: 1230px;
+  margin: 40px auto;
+  padding-inline: 10px;
+}
+.page-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 85px;
+}
+.page-title__heading {
+  margin: 0;
+  font-size: clamp(2rem, 1.825rem + 0.875vw, 2.875rem);
+}
+.page-title__subtitle {
+  margin: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+.courses__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e5e8ed;
+  box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08), 0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+    0px 12px 10px -6px rgba(154, 156, 165, 0.04), 0px 4px 4px -4px rgba(30, 33, 44, 0.03);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.card__title {
+  font-weight: 700;
+  font-size: 20px;
+}
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+}
+.card__price {
+  color: #ff4242;
+  font-size: 18px;
+  font-weight: 700;
+}
+.card__speaker {
+  color: #787a80;
+  font-size: 18px;
+}
+.card__badge {
+  padding: 4px 8px;
+
+  align-self: start;
+  color: white;
+  border-radius: 4px;
+}
+.card__marketing {
+  background-color: #03cea4;
+}
+.card__design {
+  background-color: #f52f6e;
+}
+.card__management {
+  background-color: #5a87fc;
+}
+.card__hr {
+  background-color: #f89828;
+}
+.card__development {
+  background-color: #7772f1;
+}
+
+.courses__toolkit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+.courses__filter {
+  display: flex;
+}
+.filter__list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.filter__item {
+  display: flex;
+  align-items: center;
+  position: relative;
+  font-weight: 700;
+  color: #9a9ca5;
+  cursor: pointer;
+
+  padding: 10px 20px;
+}
+.filter__item.active {
+  color: #ff3f3a;
+  border: 1px solid;
+  border-radius: 4px;
+}
+.filter__name {
+  margin: 0;
+}
+.filter__count {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  font-size: 10px;
+}
+.courses__search {
+  position: relative;
+  max-width: 315px;
+  width: 100%;
+}
+.courses__search::before {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 15px;
+  height: 15px;
+  background-image: url(../img/Search.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none;
+}
+.search__input {
+  width: 100%;
+  border: 1px solid #9a9ca5;
+  border-radius: 4px;
+  padding: 12px;
+}
+.search__input:focus {
+  outline: none;
+  border-color: #ff3f3a;
+}
+.load-btn {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: inherit;
+  border: none;
+  margin: 80px auto 0;
+  cursor: pointer;
+}
+.load-btn::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-image: url(../img/load.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.load-btn.active::before {
+  animation: loaderBtn 1s infinite;
+}
+
+@keyframes loaderBtn {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
